@@ -1,6 +1,6 @@
 # Ashaki Sorrell
 
-**Strategy & Operations Leader | Business Transformation | AI-Enabled Operations**
+**Program, Portfolio & Product Leader | Making AI the difference in how organizations plan, decide, and deliver**
 
 Every role I've held has come with the same assignment: understand how the business works, find what's getting in the way, design a better way, and help people adopt it.
 
@@ -33,7 +33,7 @@ My focus is the operating infrastructure that lets an organization scale: how pr
 
 ## Featured Work
 
-- **[Claude Skills for Program and Operations Leaders](https://github.com/Ashaki509/claude-skills):** twelve skills built on one rule, AI drafts and you decide, including one for setting up an AI governance office
+- **[Claude Skills for Program and Operations Leaders](https://github.com/Ashaki509/claude-skills):** fourteen skills built on one rule, AI drafts and you decide, including one for setting up an AI governance office
 - **[PgM OS](https://github.com/Ashaki509/pgm-os):** an open-source program management operating system for Claude that keeps a memory of each program in plain files you own
 - **[Enterprise Platform Migrations](https://github.com/Ashaki509/EnterprisePlatformMigrations):** frameworks for large-scale transformations
 - **[Engineering OKR Playbook](https://github.com/Ashaki509/engineering-okr-playbook):** practical frameworks for outcome-focused delivery
